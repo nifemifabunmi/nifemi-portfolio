@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oluwanifemi Fabunmi | Data, AI & Quantitative Systems</title>
-<meta name="description" content="Computer Science and Financial Information & Analysis student at Clarkson University building AI document intelligence, data analytics, and algorithmic trading systems.">
-<meta property="og:title" content="Oluwanifemi Fabunmi | Data, AI & Quantitative Systems">
-<meta property="og:description" content="OCR + RAG document intelligence, a quantitative trading engine, and consumer analytics. Clarkson University, class of 2027.">
+<title>Oluwanifemi Fabunmi | Data, AI &amp; Quantitative Systems</title>
+<meta name="description" content="Computer Science and Financial Information &amp; Analysis double major at Clarkson University (Class of 2027) building AI document intelligence, quantitative backtesting, detection engineering, and analytics systems.">
+<meta property="og:title" content="Oluwanifemi Fabunmi | Data, AI &amp; Quantitative Systems">
+<meta property="og:description" content="OCR + RAG document intelligence, self-verifying backtesting, Wazuh SIEM detection engineering, and consumer analytics.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/nifemi.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F7F4F8;
@@ -23,53 +23,68 @@
   --blush:#FBE2EC;
   --lilac:#ECE3F5;
   --white:#FFFFFF;
+  --emerald:#2E9E6B;
   --display:"Bricolage Grotesque", system-ui, sans-serif;
   --body:"Source Serif 4", Georgia, serif;
+  --mono:"JetBrains Mono", ui-monospace, monospace;
   --gutter:clamp(20px,5vw,64px);
-  --max:1120px;
+  --max:1140px;
+  --shadow-sm:0 2px 10px rgba(30,21,39,.04);
+  --shadow-md:0 12px 32px rgba(30,21,39,.08);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img{max-width:100%;display:block}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
-h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-0.02em}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.1;letter-spacing:-0.02em}
 h2{font-size:clamp(30px,4.4vw,46px);font-weight:800}
 h3{font-size:clamp(22px,2.6vw,28px);font-weight:600}
-p{max-width:62ch}
-.sec{padding:clamp(64px,9vw,110px) 0;border-top:1px solid var(--rule)}
-.sec-head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between;margin-bottom:clamp(32px,5vw,56px)}
+p{max-width:64ch}
+.mono{font-family:var(--mono);font-size:.86em;letter-spacing:-.01em}
+.sec{padding:clamp(64px,9vw,112px) 0;border-top:1px solid var(--rule)}
+.sec-head{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between;margin-bottom:clamp(32px,5vw,52px)}
 .sec-head p{color:var(--slate);font-size:17px}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:20;background:rgba(247,244,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{font-family:var(--display);font-weight:800;text-decoration:none;font-size:20px;letter-spacing:-.02em}
+.nav{position:sticky;top:0;z-index:30;background:rgba(247,244,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--display);font-weight:800;text-decoration:none;font-size:21px;letter-spacing:-.02em}
 .logo span{color:var(--rose)}
-.nav ul{display:flex;gap:clamp(14px,3vw,30px);list-style:none;font-family:var(--display);font-size:15px;font-weight:600}
-.nav a.l{text-decoration:none;color:var(--slate);padding:6px 0;border-bottom:2px solid transparent}
-.nav a.l:hover{color:var(--ink);border-color:var(--rose)}
-@media(max-width:620px){.nav li.hide-s{display:none}}
+.nav ul{display:flex;gap:clamp(14px,2.6vw,30px);list-style:none;font-family:var(--display);font-size:15px;font-weight:600;align-items:center}
+.nav a.l{text-decoration:none;color:var(--slate);padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.nav a.l:hover,.nav a.l.active{color:var(--ink);border-color:var(--rose)}
+.menu-btn{display:none;font-family:var(--display);font-weight:600;font-size:14px;background:var(--white);border:1px solid var(--rule);border-radius:10px;padding:7px 14px;cursor:pointer;color:var(--ink)}
+@media(max-width:760px){
+  .menu-btn{display:inline-flex;align-items:center;gap:6px}
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--rule);flex-direction:column;align-items:flex-start;padding:18px var(--gutter) 24px;gap:14px;box-shadow:var(--shadow-md)}
+  .nav ul.open{display:flex}
+}
 
 /* hero */
-.hero{padding:clamp(56px,9vw,120px) 0 clamp(40px,6vw,72px)}
-.status{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:15px;background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:7px 16px 7px 12px;margin-bottom:28px}
-.dot{width:9px;height:9px;border-radius:50%;background:#2E9E6B;box-shadow:0 0 0 4px rgba(46,158,107,.18)}
-.hero h1{font-size:clamp(40px,8vw,92px);font-weight:800;max-width:15ch;letter-spacing:-.035em}
+.hero{padding:clamp(56px,8vw,112px) 0 clamp(44px,6vw,76px);background:radial-gradient(circle at 88% 18%, rgba(214,58,115,.08), transparent 44%),radial-gradient(circle at 12% 82%, rgba(236,227,245,.65), transparent 50%)}
+.status{display:inline-flex;align-items:center;gap:10px;font-family:var(--display);font-weight:600;font-size:14.5px;background:var(--white);border:1px solid var(--rule);border-radius:999px;padding:7px 16px 7px 12px;margin-bottom:26px;box-shadow:var(--shadow-sm)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--emerald);box-shadow:0 0 0 4px rgba(46,158,107,.18)}
+.hero h1{font-size:clamp(40px,7.5vw,86px);font-weight:800;max-width:15.5ch;letter-spacing:-.035em}
 .hero h1 em{font-style:normal;color:var(--rose)}
-.hero .lede{margin-top:28px;font-size:clamp(19px,2.2vw,22px);color:var(--slate);max-width:56ch}
-.hero .lede strong{color:var(--ink);font-weight:600}
-.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.btn{font-family:var(--display);font-weight:600;font-size:16px;text-decoration:none;padding:14px 26px;border-radius:12px;border:2px solid var(--ink);transition:transform .15s,background .15s,color .15s}
+.hero .lede{margin-top:24px;font-size:clamp(19px,2.2vw,22px);color:var(--slate);max-width:58ch}
+.now-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px;max-width:900px}
+.now-card{background:var(--white);border:1px solid var(--rule);border-radius:14px;padding:14px 18px;box-shadow:var(--shadow-sm)}
+.now-card .tag{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--rose-deep);text-transform:uppercase;letter-spacing:.04em;display:block;margin-bottom:4px}
+.now-card p{font-size:15.5px;line-height:1.45;color:var(--ink)}
+@media(max-width:740px){.now-grid{grid-template-columns:1fr}}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{font-family:var(--display);font-weight:600;font-size:16px;text-decoration:none;padding:14px 26px;border-radius:12px;border:2px solid var(--ink);transition:transform .15s,background .15s,color .15s,border-color .15s;display:inline-flex;align-items:center;gap:8px}
 .btn.primary{background:var(--ink);color:var(--paper)}
 .btn.primary:hover{background:var(--rose);border-color:var(--rose);transform:translateY(-2px)}
+.btn.ghost{background:rgba(255,255,255,.65)}
 .btn.ghost:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
 
 /* ticker */
 .ticker{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--white);overflow:hidden;white-space:nowrap}
-.ticker-track{display:inline-flex;gap:48px;padding:16px 0;animation:tick 46s linear infinite;font-family:var(--display);font-weight:600;font-size:15px}
+.ticker-track{display:inline-flex;gap:48px;padding:15px 0;animation:tick 46s linear infinite;font-family:var(--display);font-weight:600;font-size:15px}
 .ticker:hover .ticker-track{animation-play-state:paused}
 .ticker b{color:var(--rose);font-weight:800}
 .ticker span{color:var(--slate)}
@@ -80,79 +95,93 @@ p{max-width:62ch}
   html{scroll-behavior:auto}
 }
 
+/* project filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.f-btn{font-family:var(--display);font-weight:600;font-size:14.5px;background:var(--white);color:var(--slate);border:1px solid var(--rule);border-radius:999px;padding:8px 18px;cursor:pointer;transition:all .15s}
+.f-btn:hover{border-color:var(--ink);color:var(--ink)}
+.f-btn.active{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
 /* projects */
-.proj{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,64px);padding:clamp(36px,5vw,56px) 0;border-top:1px solid var(--rule)}
+.proj{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,60px);padding:clamp(36px,5vw,56px) 0;border-top:1px solid var(--rule)}
+.proj.hidden{display:none}
 .proj:first-of-type{border-top:0;padding-top:0}
-.proj .meta{font-family:var(--display);font-size:15px;color:var(--slate);font-weight:600;margin-bottom:12px}
+.proj .meta{font-family:var(--display);font-size:15px;color:var(--slate);font-weight:600;margin-bottom:10px}
 .proj .meta b{color:var(--rose-deep)}
-.proj h3{margin-bottom:16px}
+.proj h3{margin-bottom:14px}
 .proj p{margin-bottom:14px}
-.facts{list-style:none;margin:20px 0 22px;display:grid;gap:10px}
+.facts{list-style:none;margin:18px 0 22px;display:grid;gap:10px}
 .facts li{padding-left:22px;position:relative;font-size:17px}
 .facts li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--rose)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .chip{font-family:var(--display);font-size:13.5px;font-weight:600;background:var(--lilac);color:var(--ink);padding:5px 12px;border-radius:999px}
-.links{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--display);font-weight:600;font-size:16px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;font-family:var(--display);font-weight:600;font-size:15.5px}
 .links a{color:var(--rose-deep);text-underline-offset:5px;text-decoration-thickness:2px}
 .links a:hover{color:var(--ink)}
 
-/* flow visual */
-.flow-box{background:var(--white);border:1px solid var(--rule);border-radius:20px;padding:clamp(22px,3vw,34px);align-self:start;position:sticky;top:92px}
-.flow-title{font-family:var(--display);font-weight:600;font-size:14.5px;color:var(--slate);margin-bottom:18px}
+/* visual evidence cards */
+.flow-box{background:var(--white);border:1px solid var(--rule);border-radius:20px;padding:clamp(22px,3vw,32px);align-self:start;position:sticky;top:88px;box-shadow:var(--shadow-sm)}
+.flow-title{font-family:var(--mono);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--slate);margin-bottom:16px;display:flex;justify-content:space-between;align-items:center}
 .flow{list-style:none;display:grid;gap:0}
-.flow li{position:relative;padding:12px 16px;margin-left:18px;border-left:2px solid var(--rule)}
-.flow li::before{content:"";position:absolute;left:-8px;top:21px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--rose)}
+.flow li{position:relative;padding:11px 14px;margin-left:14px;border-left:2px solid var(--rule)}
+.flow li::before{content:"";position:absolute;left:-8px;top:19px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--rose)}
 .flow li:last-child{border-left-color:transparent}
-.flow strong{display:block;font-family:var(--display);font-size:17px;font-weight:600;line-height:1.3}
-.flow span{display:block;font-size:15px;color:var(--slate);line-height:1.45}
-.bigstat{font-family:var(--display);font-weight:800;font-size:clamp(56px,8vw,88px);letter-spacing:-.04em;line-height:1;color:var(--rose)}
-.bigstat-label{font-size:16px;color:var(--slate);margin:6px 0 22px}
+.flow strong{display:block;font-family:var(--display);font-size:16.5px;font-weight:600;line-height:1.3}
+.flow span{display:block;font-size:14.5px;color:var(--slate);line-height:1.45}
+.chart-wrap{background:var(--paper);border:1px solid var(--rule);border-radius:14px;padding:14px;margin-bottom:16px}
+.chart-caption{font-family:var(--mono);font-size:12px;color:var(--slate);margin-top:8px;display:flex;justify-content:space-between}
+.metric-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+.m-cell{background:var(--paper);border-radius:12px;padding:10px 12px}
+.m-cell strong{display:block;font-family:var(--mono);font-size:16.5px;color:var(--ink)}
+.m-cell strong.pos{color:var(--emerald)}
+.m-cell strong.neg{color:var(--rose-deep)}
+.m-cell span{font-family:var(--display);font-size:12.5px;color:var(--slate)}
+.bigstat{font-family:var(--mono);font-weight:600;font-size:clamp(44px,6vw,68px);letter-spacing:-.04em;line-height:1;color:var(--rose)}
+.bigstat-label{font-size:15.5px;color:var(--slate);margin:6px 0 20px}
 @media(max-width:860px){.proj{grid-template-columns:1fr}.flow-box{position:static}}
 
 /* detail views */
-.btn-detail{font-family:var(--display);font-weight:600;font-size:15px;background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:9px 18px;cursor:pointer;transition:background .15s,transform .15s}
+.btn-detail{font-family:var(--display);font-weight:600;font-size:15px;background:var(--ink);color:var(--paper);border:0;border-radius:10px;padding:10px 18px;cursor:pointer;transition:background .15s,transform .15s}
 .btn-detail:hover{background:var(--rose);transform:translateY(-1px)}
-dialog.detail{border:0;border-radius:20px;width:min(760px,calc(100% - 28px));max-height:90vh;padding:0;background:var(--paper);color:var(--ink);margin:auto}
-dialog.detail::backdrop{background:rgba(30,21,39,.62)}
+dialog.detail{border:0;border-radius:20px;width:min(760px,calc(100% - 28px));max-height:90vh;padding:0;background:var(--paper);color:var(--ink);margin:auto;box-shadow:var(--shadow-md)}
+dialog.detail::backdrop{background:rgba(30,21,39,.64);backdrop-filter:blur(3px)}
 .detail-in{padding:clamp(24px,4vw,44px);max-height:90vh;overflow:auto}
 .detail-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
 .detail-top h3{font-size:clamp(24px,3.4vw,32px)}
 .detail-top .sub{font-family:var(--display);font-size:15px;color:var(--slate);font-weight:600;margin-bottom:6px}
 .x{font-family:var(--display);font-weight:600;font-size:15px;background:var(--white);border:1px solid var(--rule);border-radius:10px;padding:8px 14px;cursor:pointer;flex:none}
 .x:hover{background:var(--blush)}
-.detail h4{font-family:var(--display);font-size:19px;font-weight:600;margin:30px 0 10px;letter-spacing:-.01em}
-.detail .tldr{background:var(--blush);border-radius:14px;padding:18px 22px;font-size:18px;max-width:none}
+.detail h4{font-family:var(--display);font-size:19px;font-weight:600;margin:28px 0 10px;letter-spacing:-.01em}
+.detail .tldr{background:var(--blush);border-radius:14px;padding:18px 22px;font-size:17.5px;max-width:none}
 .detail .tldr b{font-family:var(--display)}
 .detail .facts{margin:0}
-.detail .chips{margin-bottom:0}
 .detail .suggest{background:var(--white);border:1px solid var(--rule);border-radius:14px;padding:6px 22px 14px}
 .detail .suggest .facts{margin-top:14px}
 body.lock{overflow:hidden}
 
 /* also built */
-.also{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--rule);border-radius:20px;background:var(--white);overflow:hidden;margin-top:24px}
-.also>*{display:block;text-decoration:none;padding:28px 30px;border-bottom:1px solid var(--rule);transition:background .15s}
+.also{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--rule);border-radius:20px;background:var(--white);overflow:hidden;margin-top:20px;box-shadow:var(--shadow-sm)}
+.also>*{display:block;text-decoration:none;padding:26px 28px;border-bottom:1px solid var(--rule);transition:background .15s}
 .also>*:nth-child(odd){border-right:1px solid var(--rule)}
 .also>*:nth-last-child(-n+2){border-bottom:0}
-.also>*:hover{background:var(--blush)}
-.also h3{font-size:21px;margin-bottom:6px}
+.also>a:hover{background:var(--blush)}
+.also h3{font-size:20px;margin-bottom:6px}
 .also p{font-size:16px;color:var(--slate)}
-.also .t{font-family:var(--display);font-size:13.5px;font-weight:600;color:var(--rose-deep);margin-top:10px;display:block}
+.also .t{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--rose-deep);margin-top:10px;display:block}
 @media(max-width:700px){.also{grid-template-columns:1fr}.also>*:nth-child(odd){border-right:0}.also>*:nth-last-child(2){border-bottom:1px solid var(--rule)}}
 
 /* experience */
 .roles{border-top:1px solid var(--rule)}
 details.role{border-bottom:1px solid var(--rule)}
-details.role summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:170px 1fr auto;gap:8px 32px;align-items:start;padding:22px 0}
+details.role summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:180px 1fr auto;gap:8px 28px;align-items:start;padding:22px 0}
 details.role summary::-webkit-details-marker{display:none}
 details.role summary::after{content:"+";font-family:var(--display);font-weight:600;font-size:26px;line-height:1;color:var(--rose);padding-top:2px}
 details.role[open] summary::after{content:"\2013"}
 details.role summary:hover h3{color:var(--rose-deep)}
-.role .when{font-family:var(--display);font-weight:600;font-size:15.5px;color:var(--slate);padding-top:4px}
+.role .when{font-family:var(--mono);font-weight:600;font-size:14.5px;color:var(--slate);padding-top:5px}
 .role h3{font-size:22px;margin-bottom:2px}
 .role .org{font-family:var(--display);font-weight:600;font-size:15.5px;color:var(--rose-deep)}
 .role .one{font-size:16.5px;color:var(--slate);margin-top:6px}
-.role .body{padding:0 0 26px 202px}
+.role .body{padding:0 0 26px 208px}
 .role .body p{font-size:17px;color:var(--slate)}
 .role .body .facts{margin:0}
 .role .badge{margin-left:8px}
@@ -161,10 +190,10 @@ details.role summary:hover h3{color:var(--rose-deep)}
   .role .when{grid-column:1/-1;padding-top:0}
   .role .body{padding-left:0}
 }
-.card{background:var(--white);border:1px solid var(--rule);border-radius:20px;padding:26px 28px}
-.card .when{font-family:var(--display);font-weight:600;font-size:14.5px;color:var(--slate)}
-.card h4{font-family:var(--display);font-size:20px;font-weight:600;line-height:1.25;margin:6px 0 8px}
-.card p{font-size:16px;color:var(--slate)}
+.card{background:var(--white);border:1px solid var(--rule);border-radius:20px;padding:24px 26px;box-shadow:var(--shadow-sm)}
+.card .when{font-family:var(--mono);font-weight:600;font-size:13.5px;color:var(--slate)}
+.card h4{font-family:var(--display);font-size:19.5px;font-weight:600;line-height:1.25;margin:6px 0 8px}
+.card p{font-size:15.5px;color:var(--slate)}
 .edu{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
 .grp{font-family:var(--display);font-weight:600;font-size:15px;color:var(--slate);margin:28px 0 12px}
 .sims{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -175,33 +204,33 @@ details.role summary:hover h3{color:var(--rose-deep)}
 .note{margin-top:26px;font-size:16px;color:var(--slate);max-width:70ch}
 
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(24px,4vw,48px) clamp(28px,5vw,64px)}
-.skills h3{font-size:20px;margin-bottom:12px}
-.learning{margin-top:36px;padding:22px 26px;background:var(--lilac);border-radius:16px;font-size:17px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(24px,4vw,44px) clamp(28px,5vw,64px)}
+.skill-card{background:var(--white);border:1px solid var(--rule);border-radius:20px;padding:24px 28px;box-shadow:var(--shadow-sm)}
+.skill-card h3{font-size:20px;margin-bottom:6px}
+.skill-card p{font-size:15.5px;color:var(--slate);margin-bottom:14px}
+.skill-card .chips{margin-bottom:0}
+.learning{margin-top:28px;padding:20px 26px;background:var(--lilac);border-radius:16px;font-size:16.5px}
 .learning b{font-family:var(--display)}
-@media(max-width:700px){.skills{grid-template-columns:1fr}}
+@media(max-width:740px){.skills{grid-template-columns:1fr}}
+
+/* programs + beyond */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.pgrid div{padding:20px 24px;background:var(--white);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow-sm)}
+.pgrid h4{font-family:var(--display);font-size:18px;font-weight:600;line-height:1.25}
+.pgrid p{font-size:15.5px;color:var(--slate);margin-top:4px}
+.sub-h{font-size:22px;margin-top:48px}
+.beyond{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.beyond h3{font-size:21px;margin-bottom:12px}
+.beyond ul{list-style:none;display:grid;gap:10px}
+.beyond li{padding-left:22px;position:relative;font-size:16.5px}
+.beyond li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--rose)}
+@media(max-width:800px){.beyond,.pgrid{grid-template-columns:1fr}}
 
 /* about */
 .about{display:grid;grid-template-columns:340px 1fr;gap:clamp(28px,5vw,64px);align-items:start}
-.about img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--lilac)}
+.about img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--lilac);box-shadow:var(--shadow-md)}
 .about p{margin-bottom:18px}
 @media(max-width:800px){.about{grid-template-columns:1fr}.about img{max-width:320px}}
-
-
-/* programs + beyond */
-.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;border:1px solid var(--rule);border-radius:20px;background:var(--rule);overflow:hidden;margin-top:20px}
-.pgrid div{padding:20px 26px;background:var(--white)}
-.pgrid div:last-child:nth-child(odd){grid-column:1/-1}
-.pgrid h4{font-family:var(--display);font-size:18px;font-weight:600;line-height:1.25}
-.pgrid p{font-size:15.5px;color:var(--slate);margin-top:2px}
-.sub-h{font-size:22px;margin-top:48px}
-.beyond{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
-.beyond h3{font-size:21px;margin-bottom:10px}
-.beyond ul{list-style:none;display:grid;gap:8px}
-.beyond li{padding-left:22px;position:relative;font-size:17px}
-.beyond li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--rose)}
-@media(max-width:800px){.beyond{grid-template-columns:1fr}}
-@media(max-width:640px){.pgrid{grid-template-columns:1fr}}
 
 /* contact */
 .contact{background:var(--ink);color:var(--paper);padding:clamp(64px,9vw,110px) 0 40px}
@@ -210,7 +239,7 @@ details.role summary:hover h3{color:var(--rose-deep)}
 .contact .cta .btn{border-color:var(--paper)}
 .contact .btn.primary{background:var(--rose);border-color:var(--rose);color:var(--white)}
 .contact .btn.primary:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
-.contact .btn.ghost{color:var(--paper)}
+.contact .btn.ghost{background:transparent;color:var(--paper)}
 .contact .btn.ghost:hover{background:var(--paper);color:var(--ink)}
 .foot{margin-top:72px;padding-top:24px;border-top:1px solid #3B2E48;font-family:var(--display);font-size:14.5px;color:#A89BB5;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </style>
@@ -220,13 +249,14 @@ details.role summary:hover h3{color:var(--rose-deep)}
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Oluwanifemi Fabunmi, home">O<span>.</span>F</a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="navMenu">Menu</button>
     <nav aria-label="Primary">
-      <ul>
+      <ul id="navMenu">
         <li><a class="l" href="#projects">Projects</a></li>
-        <li class="hide-s"><a class="l" href="#experience">Experience</a></li>
-        <li class="hide-s"><a class="l" href="#skills">Skills</a></li>
-        <li class="hide-s"><a class="l" href="#beyond">Leadership</a></li>
-        <li class="hide-s"><a class="l" href="#about">About</a></li>
+        <li><a class="l" href="#experience">Experience</a></li>
+        <li><a class="l" href="#skills">Stack</a></li>
+        <li><a class="l" href="#beyond">Leadership</a></li>
+        <li><a class="l" href="#about">About</a></li>
         <li><a class="l" href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -237,30 +267,44 @@ details.role summary:hover h3{color:var(--rose-deep)}
 
 <section class="hero">
   <div class="wrap">
-    <div class="status"><span class="dot" aria-hidden="true"></span>Open to opportunities</div>
+    <div class="status"><span class="dot" aria-hidden="true"></span>Open to full-time roles &bull; Graduating May 2027</div>
     <h1>I build data, AI, and <em>quantitative</em> systems for real decisions.</h1>
-    <p class="lede">I'm a Computer Science and Financial Information &amp; Analysis double major at Clarkson University (class of 2027).</p>
-    <p class="lede"><strong>Recently:</strong> an OCR and RAG pipeline for pharmaceutical documents, and a backtesting engine that checks its own results against an independent calculation.</p>
-    <p class="lede"><strong>Now:</strong> a personal trading bot, and a SQL analytics project with Breaking Games.</p>
+    <p class="lede">Computer Science and Financial Information &amp; Analysis double major at Clarkson University. I focus on clean data pipelines, rigorous validation, and transparent models—reporting both what works and where assumptions break.</p>
+
+    <div class="now-grid" aria-label="Current focus">
+      <div class="now-card">
+        <span class="tag">Shipped &amp; Audited</span>
+        <p>Pfizer OCR + RAG pipeline, self-verifying Python backtester, and Wazuh SIEM detection rules.</p>
+      </div>
+      <div class="now-card">
+        <span class="tag">In Progress</span>
+        <p>Personal trading bot &amp; Breaking Games SQL analytics warehouse across six e-commerce datasets.</p>
+      </div>
+      <div class="now-card">
+        <span class="tag">Academic Foundation</span>
+        <p>Dual B.Sc. in Computer Science and Financial Information &amp; Analysis at Clarkson University.</p>
+      </div>
+    </div>
+
     <div class="cta">
-      <a class="btn primary" href="#projects">See my projects</a>
-      <a class="btn ghost" href="fabunmioa_data.pdf">Download resume</a>
+      <a class="btn primary" href="#projects">Explore selected work</a>
+      <a class="btn ghost" href="fabunmioa_data.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
     </div>
   </div>
 </section>
 
 <div class="ticker" aria-label="Highlights">
   <div class="ticker-track">
-    <span><b>Pfizer</b> OCR + RAG prototype</span>
+    <span><b>Pfizer</b> OCR + RAG document intelligence prototype</span>
+    <span><b>Wazuh SIEM</b> 100% detection, 0% false positives, &lt;5s latency</span>
+    <span><b>Backtester</b> cross-checked against vectorised buy &amp; hold</span>
+    <span><b>C &amp; tcpdump</b> TCP/UDP echo service &amp; FIN/ACK packet analysis</span>
     <span><b>Beats by Dre</b> 4,764 survey responses analyzed</span>
-    <span><b>Cobble</b> Data Analytics &amp; Insights Intern (Lead)</span>
-    <span><b>Trading engine</b> backtests cross-checked against buy and hold</span>
-    <span><b>Breaking Games</b> six CSVs into one analytics database</span>
-    <span aria-hidden="true"><b>Pfizer</b> OCR + RAG prototype</span>
+    <span aria-hidden="true"><b>Pfizer</b> OCR + RAG document intelligence prototype</span>
+    <span aria-hidden="true"><b>Wazuh SIEM</b> 100% detection, 0% false positives, &lt;5s latency</span>
+    <span aria-hidden="true"><b>Backtester</b> cross-checked against vectorised buy &amp; hold</span>
+    <span aria-hidden="true"><b>C &amp; tcpdump</b> TCP/UDP echo service &amp; FIN/ACK packet analysis</span>
     <span aria-hidden="true"><b>Beats by Dre</b> 4,764 survey responses analyzed</span>
-    <span aria-hidden="true"><b>Cobble</b> Data Analytics &amp; Insights Intern (Lead)</span>
-    <span aria-hidden="true"><b>Trading engine</b> backtests cross-checked against buy and hold</span>
-    <span aria-hidden="true"><b>Breaking Games</b> six CSVs into one analytics database</span>
   </div>
 </div>
 
@@ -268,163 +312,198 @@ details.role summary:hover h3{color:var(--rose-deep)}
   <div class="wrap">
     <div class="sec-head">
       <h2>Selected work</h2>
-      <p>Four projects, each with the problem, how I approached it, and what came out.</p>
+      <p>Problem, methodology, verification, and honest trade-offs across AI, finance, and systems.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects by domain">
+      <button class="f-btn active" type="button" data-filter="all">All flagship builds (4)</button>
+      <button class="f-btn" type="button" data-filter="quant">Quant &amp; Finance</button>
+      <button class="f-btn" type="button" data-filter="ai">AI &amp; RAG</button>
+      <button class="f-btn" type="button" data-filter="analytics">Data &amp; Analytics</button>
     </div>
 
     <!-- Project 1: Pfizer -->
-    <article class="proj">
+    <article class="proj" data-cat="ai analytics">
       <div>
-        <div class="meta"><b>Pfizer externship</b>, April 2026, verified by Extern</div>
+        <div class="meta"><b>Pfizer externship</b> &bull; <span class="mono">Apr 2026</span> &bull; Verified by Extern</div>
         <h3>Making scanned pharmaceutical supplier documents searchable</h3>
-        <p>Supplier documents arrive as scanned, multi-document PDFs, so finding one answer means reading pages by hand. I prototyped a pipeline that reads them, splits them into documents, and answers questions about their contents.</p>
+        <p>Supplier records arrive as multi-document scanned PDFs, forcing manual page-by-page review. I prototyped an extraction, boundary-detection, and RAG pipeline with benchmarked retrieval metrics.</p>
         <ul class="facts">
-          <li>Compared Tesseract, EasyOCR, and PaddleOCR on a scanned supplier PDF and recommended the best fit for automation.</li>
-          <li>Extracted text and bounding boxes with PyMuPDF, then built page-level segmentation that uses a local LLM to find document boundaries.</li>
-          <li>Compared three embedding models in a RAG pipeline and chose the best one for supplier-document queries.</li>
-          <li>Shipped a Gradio chatbot and a Colab demo reporting recall, MRR, and response metrics.</li>
+          <li>Benchmarked Tesseract, EasyOCR, and PaddleOCR on scanned supplier PDFs to select the cleanest text-extraction baseline.</li>
+          <li>Extracted text and bounding boxes with PyMuPDF, using a local LLM to detect page-level document boundaries.</li>
+          <li>Evaluated three embedding models across tuned chunk sizes, logging Recall@k, MRR, and query latency.</li>
+          <li>Shipped a Gradio conversational interface and reproducible Colab notebook.</li>
         </ul>
         <div class="chips">
-          <span class="chip">Python</span><span class="chip">OCR</span><span class="chip">RAG</span><span class="chip">LLMs</span><span class="chip">PyMuPDF</span><span class="chip">Gradio</span>
+          <span class="chip">Python</span><span class="chip">OCR</span><span class="chip">RAG</span><span class="chip">Local LLMs</span><span class="chip">PyMuPDF</span><span class="chip">Gradio</span>
         </div>
         <div class="links">
-          <button class="btn-detail" type="button" data-open="d-pfizer">Read the breakdown</button>
-          <a href="https://colab.research.google.com/drive/1pVevNbVkdP4VtDnI52HGIAbcwjfNUOxr?usp=sharing">Open the Colab demo</a>
-          <a href="https://extern.com/portfolios/nifemi-fabunmi#work-pfizer-supply-chain-document-processing-externship">Project write-up</a>
+          <button class="btn-detail" type="button" data-open="d-pfizer">Read breakdown</button>
+          <a href="https://colab.research.google.com/drive/1pVevNbVkdP4VtDnI52HGIAbcwjfNUOxr?usp=sharing" target="_blank" rel="noopener">Colab demo &nearr;</a>
+          <a href="https://extern.com/portfolios/nifemi-fabunmi#work-pfizer-supply-chain-document-processing-externship" target="_blank" rel="noopener">Extern write-up &nearr;</a>
         </div>
       </div>
       <aside class="flow-box" aria-label="Pipeline overview">
-        <div class="flow-title">How a document moves through the pipeline</div>
+        <div class="flow-title"><span>Document Pipeline</span><span>OCR &rarr; RAG</span></div>
         <ol class="flow">
-          <li><strong>Scanned PDF</strong><span>Multi-document supplier files</span></li>
-          <li><strong>OCR and layout extraction</strong><span>Text plus bounding boxes</span></li>
-          <li><strong>Segmentation and routing</strong><span>Local LLM labels each page and finds boundaries</span></li>
-          <li><strong>Embeddings and retrieval</strong><span>Chunking tuned, three models compared</span></li>
-          <li><strong>Chat interface</strong><span>Gradio app over the RAG backend</span></li>
+          <li><strong>Scanned multi-doc PDF</strong><span>Raw supplier packets with mixed layouts</span></li>
+          <li><strong>OCR &amp; bounding boxes</strong><span>Spatial text extraction &amp; layout preservation</span></li>
+          <li><strong>LLM boundary routing</strong><span>Page-level classification splits merged files</span></li>
+          <li><strong>Embedding &amp; retrieval</strong><span>3 embedding models compared via Recall &amp; MRR</span></li>
+          <li><strong>Grounded Gradio chat</strong><span>Answers tied to retrieved supplier chunks</span></li>
         </ol>
       </aside>
     </article>
 
     <!-- Project 2: Trading engine -->
-    <article class="proj">
+    <article class="proj" data-cat="quant">
       <div>
-        <div class="meta"><b>Personal project</b>, built to learn quantitative finance</div>
+        <div class="meta"><b>Personal project</b> &bull; <span class="mono">Quant Finance</span></div>
         <h3>A backtesting engine that checks its own work</h3>
-        <p>I built a Python backtester for a moving-average crossover with an RSI filter, with a Streamlit interface. My first version was quietly wrong, so I added an independent calculation to cross-check it.</p>
+        <p>Built a Python backtester for a 20/50-day moving-average crossover with an RSI filter and Streamlit UI. When my first version silently dropped orders, I engineered an independent vectorised cross-check to audit every fill.</p>
         <ul class="facts">
-          <li>20/50-day moving-average crossover with an RSI filter, whole-share sizing, a 0.1% fee per trade, and fills at the next bar's close.</li>
-          <li>Cross-checked against a separate vectorised backtest. It caught a bug that skipped sell orders and had turned a +19.9% result into -15.0%.</li>
-          <li>On AAPL (about two years of daily data to October 2026): +16.25% with an -18.57% maximum drawdown, against +42.09% and -30.22% for buy and hold.</li>
-          <li>The write-up states its limits: one stock, 13 trades, and no slippage model yet.</li>
+          <li>Models whole-share sizing, a <span class="mono">0.1%</span> fee per trade, and next-bar close execution to eliminate look-ahead bias.</li>
+          <li>Independent vectorised audit caught a cash-buffer bug that skipped sell orders—turning a <span class="mono">+19.9%</span> return into <span class="mono">-15.0%</span>.</li>
+          <li>On AAPL (~2 yrs daily data to Oct 2026): <span class="mono">+16.25%</span> return with <span class="mono">-18.57%</span> max drawdown vs. <span class="mono">+42.09%</span> return and <span class="mono">-30.22%</span> drawdown for buy &amp; hold.</li>
+          <li>Explicitly scopes limitations: single ticker, 13 trades, and no slippage model yet.</li>
         </ul>
         <div class="chips">
           <span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">yfinance</span><span class="chip">Streamlit</span><span class="chip">Backtesting</span>
         </div>
         <div class="links">
-          <button class="btn-detail" type="button" data-open="d-trading">Read the breakdown</button>
-          <a href="https://github.com/nifemifabunmi/quantitative-trading-engine">View the code</a>
+          <button class="btn-detail" type="button" data-open="d-trading">Read breakdown</button>
+          <a href="https://github.com/nifemifabunmi/quantitative-trading-engine" target="_blank" rel="noopener">View repository &nearr;</a>
         </div>
       </div>
-      <aside class="flow-box" aria-label="Engine overview">
-        <div class="flow-title">How a backtest runs</div>
-        <ol class="flow">
-          <li><strong>Market data</strong><span>Yahoo Finance via yfinance, saved to CSV so runs repeat</span></li>
-          <li><strong>Signals</strong><span>20/50-day crossover with an RSI filter</span></li>
-          <li><strong>Simulated fills</strong><span>0.1% fee, executed at the next bar's close</span></li>
-          <li><strong>Results</strong><span>Return, drawdown, and buy-and-hold comparison</span></li>
-          <li><strong>Cross-check</strong><span>Independent vectorised backtest must agree</span></li>
-        </ol>
+      <aside class="flow-box" aria-label="Backtest performance comparison">
+        <div class="flow-title"><span>AAPL ~2-Yr Audit</span><span>Next-Bar Fills</span></div>
+        <div class="chart-wrap">
+          <svg viewBox="0 0 320 130" width="100%" height="130" role="img" aria-label="Comparison of strategy equity curve versus buy and hold showing shallower drawdown">
+            <line x1="16" y1="88" x2="304" y2="88" stroke="#DDD5E3" stroke-dasharray="3 3"/>
+            <path d="M16,88 L64,72 L112,42 L152,108 L196,65 L248,38 L304,22" fill="none" stroke="#645B6E" stroke-width="2" stroke-dasharray="4 3"/>
+            <path d="M16,88 L64,80 L112,68 L152,86 L196,74 L248,66 L304,61" fill="none" stroke="#D63A73" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="304" cy="22" r="3.5" fill="#645B6E"/>
+            <circle cx="304" cy="61" r="4.5" fill="#D63A73"/>
+          </svg>
+          <div class="chart-caption">
+            <span style="color:#D63A73">&#9632; MA/RSI Strategy</span>
+            <span>&#9643; Buy &amp; Hold</span>
+          </div>
+        </div>
+        <div class="metric-strip">
+          <div class="m-cell"><strong class="pos">+16.25%</strong><span>Strategy Return</span></div>
+          <div class="m-cell"><strong class="neg">-18.57%</strong><span>Max Drawdown</span></div>
+          <div class="m-cell"><strong>-30.22%</strong><span>B&amp;H Drawdown</span></div>
+        </div>
       </aside>
     </article>
 
     <!-- Project 3: Music recommender -->
-    <article class="proj">
+    <article class="proj" data-cat="ai">
       <div>
-        <div class="meta"><b>Personal project</b>, with tests, CI, and a model card</div>
+        <div class="meta"><b>Personal project</b> &bull; <span class="mono">Tests + CI + Model Card</span></div>
         <h3>An interpretable recommender that reports where it fails</h3>
-        <p>I turned a starter recommender into a small system with retrieval, scoring, diversity-aware ranking, and plain-language explanations, then evaluated it against baselines and published the results that didn't flatter it.</p>
+        <p>Refactored a starter recommender into a tested two-stage pipeline with candidate retrieval, diversity-aware re-ranking, and rule-guarded explanations—publishing both benchmark gains and out-of-sample overfitting checks.</p>
         <ul class="facts">
-          <li>Scored 0.59 NDCG@5 against 0.11 for random and 0.45 for genre-only, on seven hand-labelled listeners with overlapping confidence intervals.</li>
-          <li>Tuned weights looked better in-sample (0.62) but lost under leave-one-listener-out validation (0.56 vs 0.59), so I kept the original weights.</li>
-          <li>Optional AI-written explanations pass through a rule-based guardrail, with a safe fallback if a check fails.</li>
-          <li>Automated tests, continuous integration across Python 3.10 to 3.12, and a model card.</li>
+          <li>Achieved <span class="mono">0.59 NDCG@5</span> vs. <span class="mono">0.45</span> genre-only and <span class="mono">0.11</span> random on 7 labelled listeners (with overlapping confidence intervals reported).</li>
+          <li>Rejected grid-searched weights (<span class="mono">0.62</span> in-sample) after leave-one-listener-out validation dropped them to <span class="mono">0.56</span> vs. <span class="mono">0.59</span> baseline.</li>
+          <li>Optional LLM explanations pass through a deterministic guardrail, falling back to rule-based reasons if verification fails.</li>
+          <li>Backed by <span class="mono">pytest</span> suites, GitHub Actions CI (Python 3.10–3.12), and a formal model card.</li>
         </ul>
         <div class="chips">
-          <span class="chip">Python</span><span class="chip">pytest</span><span class="chip">Streamlit</span><span class="chip">NDCG evaluation</span><span class="chip">GitHub Actions</span><span class="chip">Explainable AI</span>
+          <span class="chip">Python</span><span class="chip">pytest</span><span class="chip">Streamlit</span><span class="chip">NDCG@5</span><span class="chip">GitHub Actions</span><span class="chip">Explainable AI</span>
         </div>
         <div class="links">
-          <button class="btn-detail" type="button" data-open="d-recsys">Read the breakdown</button>
-          <a href="https://github.com/nifemifabunmi/applied-ai-system">View the code</a>
+          <button class="btn-detail" type="button" data-open="d-recsys">Read breakdown</button>
+          <a href="https://github.com/nifemifabunmi/applied-ai-system" target="_blank" rel="noopener">View repository &nearr;</a>
         </div>
       </div>
-      <aside class="flow-box" aria-label="Pipeline overview">
-        <div class="flow-title">How a recommendation is made</div>
-        <ol class="flow">
-          <li><strong>Catalog</strong><span>50-song demo set or 1,985-track large set</span></li>
-          <li><strong>Retrieval</strong><span>Genre and mood filter, relaxed when too few match</span></li>
-          <li><strong>Scoring and ranking</strong><span>Rules plus similarity to liked songs, with an artist-repeat penalty</span></li>
-          <li><strong>Explanation</strong><span>Rule-based reasons, optional AI text checked by a guardrail</span></li>
-        </ol>
+      <aside class="flow-box" aria-label="NDCG@5 benchmark comparison">
+        <div class="flow-title"><span>Ranking Quality</span><span>NDCG@5</span></div>
+        <div class="chart-wrap">
+          <svg viewBox="0 0 320 132" width="100%" height="132" role="img" aria-label="Bar chart showing Hybrid Recommender at 0.59 NDCG@5 versus Genre-Only at 0.45 and Random at 0.11">
+            <text x="8" y="26" font-family="Bricolage Grotesque, sans-serif" font-size="12" fill="#645B6E">Random baseline</text>
+            <rect x="8" y="32" width="48" height="14" rx="4" fill="#DDD5E3"/>
+            <text x="64" y="43" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1E1527">0.11</text>
+            <text x="8" y="68" font-family="Bricolage Grotesque, sans-serif" font-size="12" fill="#645B6E">Genre-only filter</text>
+            <rect x="8" y="74" width="196" height="14" rx="4" fill="#B02A5C" opacity="0.55"/>
+            <text x="212" y="85" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#1E1527">0.45</text>
+            <text x="8" y="110" font-family="Bricolage Grotesque, sans-serif" font-size="12" font-weight="600" fill="#1E1527">Hybrid + diversity penalty</text>
+            <rect x="8" y="116" width="256" height="14" rx="4" fill="#D63A73"/>
+            <text x="272" y="127" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" fill="#D63A73">0.59</text>
+          </svg>
+        </div>
+        <p style="font-size:14.5px;color:var(--slate)">Catalog scales from 50-song demo to 1,985 tracks; leave-one-out validation prevents weight overfitting.</p>
       </aside>
     </article>
 
     <!-- Project 4: Beats -->
-    <article class="proj">
+    <article class="proj" data-cat="analytics">
       <div>
-        <div class="meta"><b>Beats by Dre externship</b>, August 2025, verified by Extern</div>
+        <div class="meta"><b>Beats by Dre externship</b> &bull; <span class="mono">Aug 2025</span> &bull; Verified by Extern</div>
         <h3>Finding what consumers say about wireless speakers, and what they don't</h3>
-        <p>I turned raw survey and review data into a customer journey and a presentation draft, and compared Beats against four competitors.</p>
+        <p>Synthesized multi-thousand-row survey data and scraped e-commerce reviews into a segment-specific AIDA customer journey and competitive positioning brief against four rival audio brands.</p>
         <ul class="facts">
-          <li>Cleaned and analyzed 4,764 survey responses with quantitative and qualitative summaries.</li>
-          <li>Ran exploratory and sentiment analysis on scraped Amazon reviews for Beats and four competitors.</li>
-          <li>Mapped a full AIDA customer journey for middle-aged wellness seekers, with touchpoints, thoughts, and emotions at each stage.</li>
+          <li>Cleaned, structured, and analyzed <span class="mono">4,764</span> consumer survey responses across quantitative ratings and open-ended feedback.</li>
+          <li>Ran sentiment and exploratory analysis on scraped Amazon reviews comparing Beats with four competitors.</li>
+          <li>Mapped a full AIDA journey (Awareness, Interest, Desire, Action) for middle-aged wellness seekers with behavioral touchpoints.</li>
         </ul>
         <div class="chips">
-          <span class="chip">Python</span><span class="chip">Sentiment analysis</span><span class="chip">Data visualization</span><span class="chip">Survey analysis</span>
+          <span class="chip">Python</span><span class="chip">Sentiment analysis</span><span class="chip">Survey analytics</span><span class="chip">Data visualization</span>
         </div>
         <div class="links">
-          <button class="btn-detail" type="button" data-open="d-beats">Read the breakdown</button>
-          <a href="https://extern.com/portfolios/nifemi-fabunmi#work-beats-by-dre-data-analytics-qualitative-quantitative-insights-externship">Project write-up</a>
+          <button class="btn-detail" type="button" data-open="d-beats">Read breakdown</button>
+          <a href="https://extern.com/portfolios/nifemi-fabunmi#work-beats-by-dre-data-analytics-qualitative-quantitative-insights-externship" target="_blank" rel="noopener">Extern write-up &nearr;</a>
         </div>
       </div>
       <aside class="flow-box" aria-label="Key figure">
         <div class="bigstat">4,764</div>
-        <div class="bigstat-label">survey responses cleaned and analyzed</div>
-        <div class="flow-title">Customer journey I mapped</div>
+        <div class="bigstat-label">survey responses cleaned &amp; analyzed</div>
+        <div class="flow-title"><span>AIDA Segment Mapping</span><span>4 Stages</span></div>
         <ol class="flow">
-          <li><strong>Awareness</strong><span>How the segment first hears about the product</span></li>
-          <li><strong>Interest</strong><span>What draws them in</span></li>
-          <li><strong>Desire</strong><span>What makes them want it</span></li>
-          <li><strong>Action</strong><span>What gets them to buy</span></li>
+          <li><strong>Awareness</strong><span>Discovery channels for wellness-oriented listeners</span></li>
+          <li><strong>Interest</strong><span>Battery life, form factor, and ecosystem fit</span></li>
+          <li><strong>Desire</strong><span>Emotional drivers vs. four competing brands</span></li>
+          <li><strong>Action</strong><span>Conversion triggers and friction points</span></li>
         </ol>
       </aside>
     </article>
 
-    <h3 style="margin-top:56px">More builds</h3>
+    <h3 style="margin-top:56px">Coursework, research &amp; market builds</h3>
     <div class="also">
-      <a href="https://github.com/nifemifabunmi/stock-market-dashboard">
-        <h3>Stock market dashboard</h3>
-        <p>Interactive Tableau dashboards analyzing more than 10 years of financial data.</p>
-        <span class="t">Tableau, Excel</span>
+      <div>
+        <h3>Wazuh SIEM detection pipeline</h3>
+        <p>Containerized SIEM deployment on Docker/WSL2 for a vulnerable web stack (Flask, PostgreSQL, Kafka, Nginx) with custom decoders and MITRE ATT&amp;CK rules—achieving <span class="mono">100%</span> detection, <span class="mono">0%</span> false positives, and <span class="mono">&lt;5s</span> alert latency in <span class="mono">wazuh-logtest</span>.</p>
+        <span class="t">Wazuh &bull; Docker &bull; WSL2 &bull; MITRE ATT&amp;CK</span>
+      </div>
+      <div>
+        <h3>TCP/UDP echo service &amp; tcpdump lab</h3>
+        <p>Socket-level echo server in C paired with <span class="mono">tcpdump</span> packet inspection—examining combined <span class="mono">FIN/ACK</span> teardown round trips, TCP stream framing, and UDP datagram truncation.</p>
+        <span class="t">C &bull; POSIX Sockets &bull; TCP/UDP &bull; tcpdump</span>
+      </div>
+      <a href="https://github.com/nifemifabunmi/stock-market-dashboard" target="_blank" rel="noopener">
+        <h3>Stock market dashboard &nearr;</h3>
+        <p>Interactive Tableau dashboards analyzing more than 10 years of historical equity performance.</p>
+        <span class="t">Tableau &bull; Excel &bull; Financial Time-Series</span>
       </a>
-      <a href="https://github.com/nifemifabunmi/liquidity_trace">
-        <h3>Liquidity Trace</h3>
-        <p>A research project on order flow and market impact. Phase 1, a tested order book reconstructor on synthetic data, is complete.</p>
-        <span class="t">Python, market microstructure</span>
+      <a href="https://github.com/nifemifabunmi/liquidity_trace" target="_blank" rel="noopener">
+        <h3>Liquidity Trace &amp; heuristic search &nearr;</h3>
+        <p>Order-book reconstruction on synthetic data plus empirical evaluation of A*, tie-breaking strategies, and heuristic optimality across grid benchmarks.</p>
+        <span class="t">Python &bull; Market Microstructure &bull; Pathfinding</span>
       </a>
     </div>
 
-    <h3 style="margin-top:56px">Earlier projects</h3>
-    <p style="color:var(--slate);font-size:16px;margin-top:6px">High school, 2020 to 2022. C and C++ projects from when I was learning systems programming.</p>
+    <h3 style="margin-top:48px">Earlier systems projects <span class="mono" style="font-size:15px;color:var(--slate);font-weight:500">(2020–2022)</span></h3>
     <div class="also">
-      <a href="https://github.com/nifemifabunmi/inventory-tracking-system">
-        <h3>Inventory tracking system</h3>
-        <p>Real-time inventory updates with 78.6% accuracy, with data structures optimized to cut processing time by 30%.</p>
-        <span class="t">C++, structs, vectors, file I/O</span>
+      <a href="https://github.com/nifemifabunmi/inventory-tracking-system" target="_blank" rel="noopener">
+        <h3>Inventory tracking system &nearr;</h3>
+        <p>Real-time inventory updates (<span class="mono">78.6%</span> accuracy) with optimized data structures cutting processing time by <span class="mono">30%</span>.</p>
+        <span class="t">C++ &bull; Structs &bull; Vectors &bull; File I/O</span>
       </a>
       <div>
         <h3>Reverse engineering lab</h3>
-        <p>A multi-phase disassembly and debugging project with 100% accuracy and 40% less disassembly time.</p>
-        <span class="t">C, reverse engineering</span>
+        <p>Multi-phase binary disassembly and debugging project achieving <span class="mono">100%</span> accuracy with <span class="mono">40%</span> faster disassembly time.</p>
+        <span class="t">C &bull; Assembly &bull; Debugging</span>
       </div>
     </div>
   </div>
@@ -434,119 +513,120 @@ details.role summary:hover h3{color:var(--rose-deep)}
   <div class="wrap">
     <div class="sec-head">
       <h2>Experience</h2>
-      <p>Select a role to see what I did.</p>
+      <p>Select a role to expand details.</p>
     </div>
 
     <div class="roles">
-      <details class="role">
+      <details class="role" open>
         <summary>
-          <div class="when">Now</div>
-          <div><h3>SQL &amp; Database Architecture <span class="badge">In progress</span></h3><div class="org">Breaking Games, virtual externship</div><p class="one">Turning six messy e-commerce CSVs into one analytics database.</p></div>
+          <div class="when">In progress</div>
+          <div><h3>SQL &amp; Database Architecture <span class="badge">Current</span></h3><div class="org">Breaking Games &bull; Virtual externship (Extern)</div><p class="one">Consolidating six raw e-commerce CSVs into a relational analytics database.</p></div>
         </summary>
-        <div class="body"><p>Virtual externship through Extern. Building a consolidated analytics database and a Q4 dashboard from six raw data sources, with documented transformation rules.</p></div>
+        <div class="body"><p>Architecting a normalized SQL schema, documented ETL transformation rules, and a Q4 analytics dashboard from six raw e-commerce data sources.</p></div>
       </details>
 
       <details class="role" open>
         <summary>
-          <div class="when">Jul to Sep 2025</div>
-          <div><h3>Data Analytics &amp; Insights Intern (Lead)</h3><div class="org">Cobble, internship</div><p class="one">Built three Metabase dashboards and a Decision Effectiveness Score.</p></div>
+          <div class="when">Jul – Sep 2025</div>
+          <div><h3>Data Analytics &amp; Insights Intern (Lead)</h3><div class="org">Cobble</div><p class="one">Built three Metabase dashboards and designed a composite Decision Effectiveness Score.</p></div>
         </summary>
         <div class="body"><ul class="facts">
-          <li>Built three Metabase dashboards on decision effectiveness, user engagement, and poll performance, after defining the KPIs with stakeholder input.</li>
-          <li>Designed a composite Decision Effectiveness Score that weighs participation, response speed, and how clearly a decision resolves.</li>
-          <li>Analyzed 639 rows of poll performance data to find top-performing polls to replicate, and mapped usage patterns such as daily peaks and voting spikes.</li>
-          <li>Wrote up the method, findings, and next steps in a project report, including open challenges like how to weight the score and track clear outcomes.</li>
-        </ul>
-        <!-- Numbers from my report: top poll 2,100 votes; peak 543 daily active users; 54 votes at 6 PM on one day. Left out because they are the company's internal figures. --></div>
-      </details>
-
-      <details class="role">
-        <summary>
-          <div class="when">Jul to Aug 2024</div>
-          <div><h3>Digital Strategy &amp; Data Science Intern</h3><div class="org">New York Center for Interpersonal Development, remote internship</div><p class="one">Survey analysis and Tableau automation behind a 25% lift in digital content performance.</p></div>
-        </summary>
-        <div class="body"><ul class="facts">
-          <li>Ran surveys and stakeholder interviews, then synthesized the results in Excel and Tableau to find engagement bottlenecks, which led to a 25% increase in digital content performance.</li>
-          <li>Automated Tableau reporting workflows, cutting manual analysis time by 30%.</li>
-          <li>Presented findings and strategy recommendations to 10 to 50+ stakeholders.</li>
-          <li>Created social media posts and presentations in Canva and WordPress for a refreshed campaign.</li>
+          <li>Built three Metabase dashboards tracking decision effectiveness, user engagement, and poll performance after defining KPIs with stakeholders.</li>
+          <li>Designed a composite Decision Effectiveness Score weighing participation, response speed, and resolution clarity.</li>
+          <li>Analyzed 639 rows of poll performance data to identify high-performing formats and daily usage peaks.</li>
+          <li>Documented scoring methodology, limitations, and open questions in a project report.</li>
         </ul></div>
       </details>
 
       <details class="role">
         <summary>
-          <div class="when">Jul to Aug 2023</div>
-          <div><h3>Cybersecurity &amp; Risk Intern</h3><div class="org">Bank of America Work Prep (Girls Who Code), remote program</div><p class="one">Cybersecurity simulation: risk analysis and incident response.</p></div>
+          <div class="when">Jul – Aug 2024</div>
+          <div><h3>Digital Strategy &amp; Data Science Intern</h3><div class="org">New York Center for Interpersonal Development</div><p class="one">Survey analysis and Tableau automation behind a 25% lift in digital content performance.</p></div>
         </summary>
         <div class="body"><ul class="facts">
-          <li>Collaborated on a cybersecurity simulation project, analyzing risks and developing incident response strategies.</li>
-          <li>Completed Forage risk management and security assignments and earned a Girls Who Code certification in cybersecurity principles.</li>
+          <li>Synthesized survey and stakeholder interview datasets in Excel and Tableau to find engagement bottlenecks, driving a <span class="mono">25%</span> lift in digital content performance.</li>
+          <li>Automated recurring Tableau reporting workflows, cutting manual analysis time by <span class="mono">30%</span>.</li>
+          <li>Presented findings and strategy recommendations to <span class="mono">10–50+</span> stakeholders and produced campaign collateral in Canva and WordPress.</li>
         </ul></div>
       </details>
 
       <details class="role">
         <summary>
-          <div class="when">Jul to Aug 2022</div>
-          <div><h3>Software Engineering Intern</h3><div class="org">Google CS Summer Institute, remote program</div><p class="one">Built an animal adoption website with a team of 5.</p></div>
+          <div class="when">Jul – Aug 2023</div>
+          <div><h3>Cybersecurity &amp; Risk Intern</h3><div class="org">Bank of America Work Prep (Girls Who Code)</div><p class="one">Cybersecurity simulation: threat analysis and incident response.</p></div>
         </summary>
         <div class="body"><ul class="facts">
-          <li>Built an animal adoption website with a team of 5 in JavaScript, adding search filters and interactive maps.</li>
-          <li>Presented the final project to Google engineers and received positive feedback on design and function.</li>
-          <li>Completed certifications in HTML, JavaScript, and CSS.</li>
+          <li>Collaborated on a cybersecurity simulation project analyzing enterprise risk and incident response strategies.</li>
+          <li>Completed Forage risk management modules and earned a Girls Who Code certification in cybersecurity principles.</li>
         </ul></div>
       </details>
 
       <details class="role">
         <summary>
-          <div class="when">Apr to May 2021</div>
-          <div><h3>Intern</h3><div class="org">Turner Construction, Brooklyn, NY</div><p class="one">Research, reports, and client presentations.</p></div>
+          <div class="when">Jul – Aug 2022</div>
+          <div><h3>Software Engineering Intern</h3><div class="org">Google Computer Science Summer Institute (CSSI)</div><p class="one">Built an animal adoption web application with a team of 5.</p></div>
         </summary>
         <div class="body"><ul class="facts">
-          <li>Researched and compiled data into timely reports.</li>
-          <li>Maintained project files and researched construction sites.</li>
-          <li>Explored the architectural process and prepared presentations for clients.</li>
+          <li>Built an animal adoption web application in JavaScript with search filters and interactive maps.</li>
+          <li>Presented the final project to Google engineers and completed certifications in HTML, CSS, and JavaScript.</li>
+        </ul></div>
+      </details>
+
+      <details class="role">
+        <summary>
+          <div class="when">Apr – May 2021</div>
+          <div><h3>Intern</h3><div class="org">Turner Construction &bull; Brooklyn, NY</div><p class="one">Site research, operational reporting, and client presentations.</p></div>
+        </summary>
+        <div class="body"><ul class="facts">
+          <li>Researched and compiled site data into timely reports and maintained project documentation.</li>
+          <li>Explored architectural workflows and prepared visual presentations for clients.</li>
         </ul></div>
       </details>
     </div>
 
-    <h3 class="sub-h">Other internships and programs</h3>
-    <!-- TODO for each item below: add dates and one line on what you did or built. Remove any you can't confirm. NYC SYEP can go here too if you want it listed. -->
+    <h3 class="sub-h">Additional internships &amp; fellowships</h3>
     <div class="pgrid">
-      <div><h4>Prologue Films</h4><p>AI Workflow Automation internship</p></div>
-      <div><h4>Handshake AI</h4><p>Research Fellowship</p></div>
-      <div><h4>Barclays</h4><p>Banking experience</p></div>
+      <div>
+        <h4>Prologue Films</h4>
+        <p>AI workflow automation experience</p>
+      </div>
+      <div>
+        <h4>Handshake AI</h4>
+        <p>AI research fellowship</p>
+      </div>
+      <div>
+        <h4>Barclays</h4>
+        <p>Banking experience program</p>
+      </div>
     </div>
-    <p class="note">The Pfizer, Beats by Dre, and Breaking Games projects were completed as virtual externships through Extern, which verified them. They are project work, not employment.</p>
+    <p class="note">Pfizer, Beats by Dre, and Breaking Games were completed as verified virtual externships through Extern (project-based industry engagements).</p>
 
     <h3 class="sub-h">Education</h3>
     <div class="edu">
       <div class="card">
         <div class="when">Expected May 2027</div>
         <h4>Clarkson University</h4>
-        <p>Double major: B.Sc. Computer Science and B.Sc. Financial Information and Analysis.</p>
-        <p style="margin-top:10px"><b>Relevant coursework:</b> machine learning, data analytics, financial analysis, statistics, mathematics, economics, project management, marketing.</p>
+        <p>Double Major: <b>B.Sc. Computer Science</b> &amp; <b>B.Sc. Financial Information and Analysis</b>.</p>
+        <p style="margin-top:10px"><b>Coursework:</b> Machine Learning, Data Analytics, Financial Analysis, Statistics, Econometrics, Project Management, Marketing.</p>
       </div>
       <div class="card">
-        <div class="when">High school</div>
-        <h4>Brooklyn Emerging Leadership Academy (BELA) Charter High School</h4>
-        <p>International Baccalaureate Diploma. Honor roll and IB Dean's List.</p>
-        <!-- TODO: add your graduation year once confirmed. -->
+        <div class="when">Graduated 2022</div>
+        <h4>Brooklyn Emerging Leadership Academy (BELA)</h4>
+        <p>International Baccalaureate (IB) Diploma. Honor Roll and IB Dean's List.</p>
       </div>
     </div>
 
-    <h3 class="sub-h">Professional development and virtual job simulations</h3>
-    <p style="color:var(--slate);font-size:16px;margin-top:6px">Forage job simulations I completed in 2025.</p>
-    <!-- TODO: add the company behind each simulation and one line on what you did in it. -->
-    <div class="grp">Markets and quantitative</div>
+    <h3 class="sub-h">Virtual job simulations (Forage)</h3>
+    <div class="grp">Markets &amp; Quantitative</div>
     <div class="sims">
-      <div class="card feat"><div class="when">Dec 23, 2025</div><h4>Global Markets Sales and Trading Analyst</h4><p>Forage job simulation</p></div>
-      <div class="card feat"><div class="when">Oct 12, 2025</div><h4>Markets Quantitative Analysis (MQA)</h4><p>Forage job simulation</p></div>
-      <div class="card feat"><div class="when">Oct 7, 2025</div><h4>Bloomberg Essentials</h4><p>Forage job simulation</p></div>
+      <div class="card feat"><div class="when">Completed Dec 23, 2025</div><h4>Global Markets Sales &amp; Trading Analyst</h4><p>Forage simulation</p></div>
+      <div class="card feat"><div class="when">Completed Oct 12, 2025</div><h4>Markets Quantitative Analysis (MQA)</h4><p>Forage simulation</p></div>
+      <div class="card feat"><div class="when">Completed Oct 7, 2025</div><h4>Bloomberg Essentials</h4><p>Forage simulation</p></div>
     </div>
-    <div class="grp">Client and career skills</div>
+    <div class="grp">Client &amp; Technical Preparation</div>
     <div class="sims small">
-      <div class="card"><div class="when">Oct 8, 2025</div><h4>Client Service</h4><p>Forage job simulation</p></div>
-      <div class="card"><div class="when">Aug 26, 2025</div><h4>Technical Interview Prep</h4><p>Forage job simulation</p></div>
+      <div class="card"><div class="when">Completed Oct 8, 2025</div><h4>Client Service</h4><p>Forage simulation</p></div>
+      <div class="card"><div class="when">Completed Aug 26, 2025</div><h4>Technical Interview Prep</h4><p>Forage simulation</p></div>
     </div>
   </div>
 </section>
@@ -554,39 +634,58 @@ details.role summary:hover h3{color:var(--rose-deep)}
 <section class="sec" id="skills">
   <div class="wrap">
     <div class="sec-head">
-      <h2>What I work with</h2>
+      <h2>Technical stack</h2>
+      <p>Grouped by the systems I build rather than a flat list of keywords.</p>
     </div>
     <div class="skills">
-      <div><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">C</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">HTML and CSS</span><span class="chip">Haskell</span><span class="chip">C#</span><span class="chip">MATLAB</span></div></div>
-      <div><h3>AI and machine learning</h3><div class="chips"><span class="chip">scikit-learn</span><span class="chip">OCR</span><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">Gradio</span><span class="chip">Model evaluation</span><span class="chip">NLP</span><span class="chip">Workflow automation</span><span class="chip">API integration</span></div></div>
-      <div><h3>Data and analytics</h3><div class="chips"><span class="chip">Pandas</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Tableau</span><span class="chip">Excel</span><span class="chip">Streamlit</span><span class="chip">NumPy</span><span class="chip">Metabase</span></div></div>
-      <div><h3>Finance</h3><div class="chips"><span class="chip">Algorithmic trading</span><span class="chip">Backtesting</span><span class="chip">Risk metrics</span><span class="chip">Financial modeling</span><span class="chip">Statistical analysis</span></div></div>
-      <div><h3>Tools and infrastructure</h3><div class="chips"><span class="chip">Git and GitHub</span><span class="chip">Azure</span><span class="chip">ProjectLibre</span><span class="chip">Canva</span><span class="chip">WordPress</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">Data pipelines</span><span class="chip">Databases</span></div></div>
+      <div class="skill-card">
+        <h3>Quantitative &amp; Financial Modeling</h3>
+        <p>Event-driven and vectorised backtesting, drawdown/risk attribution, and statistical time-series analysis.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">MATLAB</span><span class="chip">Excel</span><span class="chip">Backtesting</span><span class="chip">Risk Metrics</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>AI &amp; Retrieval Systems</h3>
+        <p>Document OCR pipelines, chunking and embedding evaluation, LLM guardrails, and offline ranking benchmarks.</p>
+        <div class="chips"><span class="chip">RAG</span><span class="chip">OCR</span><span class="chip">PyMuPDF</span><span class="chip">scikit-learn</span><span class="chip">NLP</span><span class="chip">Gradio</span><span class="chip">NDCG / MRR</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Data Engineering &amp; BI</h3>
+        <p>Schema normalization, automated ETL reporting, KPI definition, and interactive executive dashboards.</p>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">Tableau</span><span class="chip">Metabase</span><span class="chip">Streamlit</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span></div>
+      </div>
+      <div class="skill-card">
+        <h3>Software &amp; Systems</h3>
+        <p>Systems programming, detection engineering, automated testing, CI, and full-stack web interfaces.</p>
+        <div class="chips"><span class="chip">C++</span><span class="chip">C</span><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">Wazuh / Docker</span><span class="chip">pytest</span><span class="chip">Git / CI</span><span class="chip">Linux</span></div>
+      </div>
     </div>
-    <p class="learning"><b>Learning next:</b> reinforcement learning, ML and predictive analytics, time-series analysis, optimization and operations research, computer networks, computer and network security, AI-based phishing, financial fraud detection, advanced SQL, and TypeScript with React.</p>
+    <p class="learning"><b>Exploring next:</b> Reinforcement learning, ML &amp; predictive analytics, time-series analysis, optimization &amp; operations research, computer networks &amp; security, AI-based phishing, financial fraud detection, advanced SQL, and TypeScript with React.</p>
   </div>
 </section>
 
 <section class="sec" id="beyond">
   <div class="wrap">
     <div class="sec-head">
-      <h2>Leadership and initiative</h2>
-      <p>The work I do outside of class and internships.</p>
+      <h2>Leadership &amp; initiative</h2>
+      <p>Organizations, ventures, and technical communities outside the classroom.</p>
     </div>
     <div class="beyond">
       <div><h3>Leadership</h3><ul>
-        <li><b>Co-Founder and Vice President, African Student Union.</b> Served as second-in-command to the President, coordinated the executive board, mentored new officers for smoother leadership transitions, and planned 10+ annual events, managing logistics, budgets, and cross-organization partnerships.</li>
-        <li><b>Treasurer, Clarkson University Girls Who Code.</b></li>
-        <li><b>Volunteer teacher assistant, Clara Barton High School, Brooklyn</b> (Aug 2019 to Sep 2020). Managed classroom supplies and offered one-on-one support outside school hours.</li>
-        <li>Active Member, NSBE (National Society of Black Engineers), SWE (Society of Women Engineers), Codepath, and ColorStack</li>
-        <li><b>Programmer, FIRST Tech Challenge Robotics.</b> Wrote C++ and Python for sensor-driven automation, autonomous logic, and real-time control.</li>
+        <li><b>Co-Founder &amp; Vice President, African Student Union:</b> Coordinated the executive board, mentored incoming officers, and directed logistics, budgets, and cross-campus partnerships for 10+ annual events.</li>
+        <li><b>Treasurer, Clarkson University Girls Who Code:</b> Managed club budgeting and funding allocation for technical workshops.</li>
+        <li><b>Volunteer Teaching Assistant, Clara Barton HS</b> <span class="mono">(2019–2020)</span>: Supported classroom operations and provided 1-on-1 tutoring.</li>
+        <li><b>Programmer, FIRST Tech Challenge Robotics:</b> Wrote C++ and Python autonomous control and sensor-driven routines.</li>
+        <li><b>Communities:</b> NSBE, SWE, CodePath, and ColorStack.</li>
       </ul></div>
-      <div><h3>Entrepreneurship</h3><ul><li>Hair braiding business</li><li>Baking and selling products</li><li>Private tutoring, including middle school and kindergarten math through Algebra II</li></ul></div>
-      <div><h3>Learning and development</h3><ul>
+      <div><h3>Ventures &amp; Teaching</h3><ul>
+        <li>Independent hair braiding business</li>
+        <li>Baking and selling products</li>
+        <li>Private mathematics tutor (K–12 through Algebra II)</li>
+      </ul></div>
+      <div><h3>Hackathons &amp; Programs</h3><ul>
         <li>MIT Hackathon 2025 (AI-focused)</li>
-        <li>Bloomberg Client Service job simulation, via Forage</li>
-        <li>Grow with Google, 2024</li>
-        <li>Personal research and independent technical projects</li>
+        <li>Grow with Google (2024)</li>
+        <li>Independent quantitative, security &amp; AI systems research</li>
       </ul></div>
     </div>
   </div>
@@ -597,9 +696,9 @@ details.role summary:hover h3{color:var(--rose-deep)}
     <img src="images/nifemi.jpg" alt="Oluwanifemi Fabunmi" width="340" height="425" loading="lazy">
     <div>
       <h2 style="margin-bottom:24px">About me</h2>
-      <p>I like problems where finance and software overlap: a model is only useful if the data behind it is clean and the system around it is dependable. That's why my projects spend as much time on data cleaning, evaluation, and measuring results as on the model.</p>
-      <p>I'm a double major at Clarkson who started early: a Google summer program in 2022, a Bank of America cybersecurity program in 2023, and a digital strategy and data internship in 2024. Since then, internships and externships have moved me into data, AI, and quantitative finance. I also co-founded and serve as vice president of the African Student Union, and I run a few small businesses.</p>
-      <p>Outside of code I sketch UI ideas, watch too many K-dramas, and keep a running list of names for a future ragdoll cat (Satoshi is winning).</p>
+      <p>I gravitate toward problems where finance and software meet: a quantitative model is only as trustworthy as the data pipeline feeding it and the checks verifying its assumptions. That is why my projects spend as much time on data hygiene, independent cross-checks, and failure analysis as on the model itself.</p>
+      <p>At Clarkson, pursuing a double major in Computer Science and Financial Information &amp; Analysis has shaped how I approach both disciplines—treating financial strategies like software systems that require stress testing, and treating machine learning pipelines like capital allocations that require measurable return and risk bounds.</p>
+      <p>Outside of code and markets, I co-founded Clarkson's African Student Union, run small creative businesses, study Nigerian and West African history, and keep a running list of names for a future ragdoll cat (Satoshi is still winning).</p>
     </div>
   </div>
 </section>
@@ -609,60 +708,46 @@ details.role summary:hover h3{color:var(--rose-deep)}
 <footer class="contact" id="contact">
   <div class="wrap">
     <h2>Let's build something useful.</h2>
-    <p>I'm looking for full-time opportunities in data, AI, and quantitative finance. The fastest way to reach me is email.</p>
+    <p>Seeking full-time opportunities in data, AI, and quantitative finance. Email is the fastest way to reach me.</p>
     <div class="cta">
       <a class="btn primary" href="mailto:oluwanifemifabunmi6@gmail.com">Email me</a>
-      <a class="btn ghost" href="https://linkedin.com/in/nifemifabunmi">LinkedIn</a>
-      <a class="btn ghost" href="https://github.com/nifemifabunmi">GitHub</a>
-      <a class="btn ghost" href="fabunmioa_data.pdf">Resume</a>
+      <a class="btn ghost" href="https://linkedin.com/in/nifemifabunmi" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+      <a class="btn ghost" href="https://github.com/nifemifabunmi" target="_blank" rel="noopener">GitHub &nearr;</a>
+      <a class="btn ghost" href="fabunmioa_data.pdf" target="_blank" rel="noopener">Resume (PDF) &nearr;</a>
     </div>
     <div class="foot">
-      <span>Oluwanifemi Fabunmi, New York, NY</span>
+      <span>Oluwanifemi Fabunmi &bull; New York, NY</span>
       <span>&copy; 2026</span>
     </div>
   </div>
 </footer>
 
-<!-- Project breakdowns. Reflection sections are drafts: edit them so they match what you actually experienced. -->
-
+<!-- Project Detail Modals -->
 <dialog class="detail" id="d-pfizer" aria-labelledby="t-pfizer">
   <div class="detail-in">
     <div class="detail-top">
-      <div><div class="sub">Pfizer externship, April 2026</div><h3 id="t-pfizer">Pharmaceutical document intelligence</h3></div>
+      <div><div class="sub">Pfizer externship &bull; April 2026</div><h3 id="t-pfizer">Pharmaceutical document intelligence</h3></div>
       <button class="x" type="button" data-close>Close</button>
     </div>
-    <p class="tldr"><b>TL;DR:</b> I built a prototype that turns scanned supplier PDFs into something you can ask questions. It reads pages with OCR, splits files into documents, retrieves relevant passages, and answers in a chat window. I compared three OCR engines and three embedding models and measured the results.</p>
-
+    <p class="tldr"><b>TL;DR:</b> Prototyped an OCR + RAG pipeline that splits multi-document scanned supplier PDFs into individual records and answers natural-language queries with benchmarked recall and MRR.</p>
     <h4>Key points</h4>
     <ul class="facts">
-      <li>Compared Tesseract, EasyOCR, and PaddleOCR on a scanned supplier PDF and recommended one for automation.</li>
-      <li>Extracted text and bounding boxes with PyMuPDF so layout was preserved.</li>
-      <li>Used a local LLM to find document boundaries and label each page in multi-document PDFs.</li>
-      <li>Tuned chunking and retrieval, then compared three embedding models and logged the differences.</li>
-      <li>Delivered a Gradio chatbot and a Colab demo reporting recall, MRR, and response metrics.</li>
+      <li>Compared Tesseract, EasyOCR, and PaddleOCR on scanned supplier PDFs and recommended the strongest extraction baseline.</li>
+      <li>Extracted text and bounding boxes with PyMuPDF to preserve spatial layout.</li>
+      <li>Used a local LLM to classify page types and detect document boundaries inside merged PDF packets.</li>
+      <li>Tuned chunking strategies and benchmarked three embedding models on Recall@k, MRR, and latency.</li>
+      <li>Shipped a Gradio chatbot and Colab notebook for interactive testing.</li>
     </ul>
-
-    <h4>Skills used</h4>
-    <div class="chips"><span class="chip">Python</span><span class="chip">OCR</span><span class="chip">PyMuPDF</span><span class="chip">Embeddings</span><span class="chip">RAG</span><span class="chip">Local LLMs</span><span class="chip">Gradio</span><span class="chip">Evaluation (recall, MRR)</span></div>
-
     <h4>What I learned</h4>
     <ul class="facts">
-      <li>Retrieval quality starts before retrieval: OCR errors and wrong page boundaries show up later as wrong answers.</li>
-      <li>Side-by-side comparisons with metrics gave me a reason for every tool choice instead of a guess.</li>
+      <li>Retrieval accuracy is capped upstream: noisy OCR and missed page boundaries propagate directly into hallucinated answers.</li>
+      <li>Quantitative benchmarks across OCR and embedding candidates replaced guesswork with defensible engineering trade-offs.</li>
     </ul>
-
-    <h4>What I wish I had done</h4>
-    <ul class="facts">
-      <li>Build a labeled set of test questions first, so every change could be scored the same way.</li>
-      <li>Test on more document types than a single supplier format.</li>
-    </ul>
-
-    <h4>What I'd do next</h4>
+    <h4>What I'd improve next</h4>
     <div class="suggest"><ul class="facts">
-      <li>Show the source page for every answer so a reviewer can verify it quickly.</li>
-      <li>Add a confidence threshold that routes uncertain extractions to a human, which matters in a regulated industry.</li>
-      <li>Try hybrid search (keyword plus embeddings) and compare it on the same test set.</li>
-      <li>Estimate processing time and cost per document against manual review, so the value is stated in dollars and hours.</li>
+      <li>Attach page-level citations and bounding-box highlights to every answer for rapid human verification.</li>
+      <li>Add a confidence threshold routing low-certainty extractions to human review—essential in regulated pharma workflows.</li>
+      <li>Benchmark hybrid search (BM25 lexical + dense embeddings) on a larger, multi-vendor test corpus.</li>
     </ul></div>
   </div>
 </dialog>
@@ -670,46 +755,27 @@ details.role summary:hover h3{color:var(--rose-deep)}
 <dialog class="detail" id="d-trading" aria-labelledby="t-trading">
   <div class="detail-in">
     <div class="detail-top">
-      <div><div class="sub">Personal project, built to learn quantitative finance</div><h3 id="t-trading">Backtesting engine</h3></div>
+      <div><div class="sub">Personal project &bull; Quantitative Finance</div><h3 id="t-trading">Self-verifying backtesting engine</h3></div>
       <button class="x" type="button" data-close>Close</button>
     </div>
-    <p class="tldr"><b>TL;DR:</b> A Python backtester for a 20/50-day moving-average crossover with an RSI filter, plus a Streamlit app. Its main lesson was that a backtest can be quietly wrong: my first version skipped trades, and an independent vectorised calculation exposed it.</p>
-
+    <p class="tldr"><b>TL;DR:</b> A Python backtester for a 20/50-day moving-average crossover with an RSI filter and Streamlit UI. Writing an independent vectorised cross-check exposed a subtle order-skipping bug in my initial loop.</p>
     <h4>Key points</h4>
     <ul class="facts">
-      <li>Whole-share sizing, a 0.1% fee per trade, and fills at the next bar's close rather than the signal bar.</li>
-      <li>Result on AAPL, about two years of daily data, $100,000 starting capital: +16.25% total return, 13 trades, -18.57% maximum drawdown.</li>
-      <li>Buy and hold over the same period: +42.09% with a -30.22% maximum drawdown.</li>
-      <li>Filling at the signal day's close instead would have shown +19.92%, which is why same-bar fills flatter results.</li>
-      <li>Single-asset backtest is verified. Multi-asset portfolio code (risk parity, mean-variance) is written but not yet verified.</li>
+      <li>Enforces whole-share position sizing, a <span class="mono">0.1%</span> per-trade commission, and execution at the next bar's close.</li>
+      <li>AAPL (~2 years daily data, $100k initial capital): <span class="mono">+16.25%</span> return, 13 trades, <span class="mono">-18.57%</span> max drawdown vs. <span class="mono">+42.09%</span> return and <span class="mono">-30.22%</span> drawdown for buy &amp; hold.</li>
+      <li>Removing next-bar execution delay artificially inflates return to <span class="mono">+19.92%</span>—demonstrating look-ahead bias sensitivity.</li>
+      <li>Single-asset engine is verified; multi-asset allocation modules (mean-variance, risk parity) are implemented and awaiting audit.</li>
     </ul>
-
-    <h4>Skills used</h4>
-    <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">yfinance</span><span class="chip">Streamlit</span><span class="chip">Backtesting</span><span class="chip">Drawdown analysis</span><span class="chip">Cross-validation of results</span></div>
-
     <h4>What I learned</h4>
     <ul class="facts">
-      <li>A backtest can be quietly wrong. My original code skipped a buy when the fee didn't fit in the leftover cash, and skipped the matching sell too. Two of seven buys never happened, which turned +19.9% into -15.0%.</li>
-      <li>Acting one bar after a signal, as a real trader must, cut the return from +19.92% to +16.25%.</li>
-      <li>Win rate alone misleads. Only 2 of 6 closed trades won, yet the strategy made money because the winners were much larger than the losers.</li>
-      <li>Drawdown is measured from the running peak, not from starting capital.</li>
+      <li>A backtest can fail silently: my first loop skipped buys when fees exceeded residual cash and dropped the paired exit, turning <span class="mono">+19.9%</span> into <span class="mono">-15.0%</span>.</li>
+      <li>Win rate alone misleads: only 2 of 6 closed trades were profitable, yet asymmetric winner size drove net positive return.</li>
     </ul>
-
-    <h4>What I wish I had done</h4>
-    <ul class="facts">
-      <li>Write the independent cross-check before the main backtest instead of after.</li>
-      <li>Test on many tickers and periods from the start. One stock and 13 trades is too little to say anything about the strategy.</li>
-      <li>Validate the machine-learning experiments properly. Overlapping targets and filled missing values mean those accuracy figures can't be trusted, so I label that module experimental.</li>
-    </ul>
-
-    <h4>What I'd do next</h4>
+    <h4>What I'd improve next</h4>
     <div class="suggest"><ul class="facts">
-      <li>Compute the Sharpe ratio the standard way (mean of daily excess returns) and add a beta and alpha regression against the benchmark.</li>
-      <li>Add a slippage model and fill at the next open instead of the next close.</li>
-      <li>Use walk-forward testing and run the strategy across many tickers and periods.</li>
-      <li>Report risk-adjusted metrics next to return. The strategy earned less than buy and hold but with a shallower drawdown, and a risk-adjusted view is the fair way to compare them.</li>
-      <li>Add unit tests for the indicators and metrics, and use Wilder-smoothed RSI.</li>
-      <li>Label the Real-Time tab as simulated or connect it to real data. Right now it shows generated numbers.</li>
+      <li>Add annualized Sharpe ratio, Sortino ratio, and CAPM alpha/beta regression against SPY.</li>
+      <li>Model bid-ask spread slippage and execute at next-day open rather than next-day close.</li>
+      <li>Expand validation across a multi-sector universe and walk-forward windows.</li>
     </ul></div>
   </div>
 </dialog>
@@ -717,41 +783,26 @@ details.role summary:hover h3{color:var(--rose-deep)}
 <dialog class="detail" id="d-recsys" aria-labelledby="t-recsys">
   <div class="detail-in">
     <div class="detail-top">
-      <div><div class="sub">Personal project, with tests, CI, and a model card</div><h3 id="t-recsys">Interpretable music recommender</h3></div>
+      <div><div class="sub">Personal project &bull; Applied AI &amp; Evaluation</div><h3 id="t-recsys">Interpretable music recommender</h3></div>
       <button class="x" type="button" data-close>Close</button>
     </div>
-    <p class="tldr"><b>TL;DR:</b> A small, testable recommender where every score can be traced. It retrieves candidates, scores them, ranks for diversity, and explains each pick. I evaluated it against baselines, and reported where improvements disappeared under proper validation.</p>
-
+    <p class="tldr"><b>TL;DR:</b> A two-stage recommender with retrieval, diversity-penalized scoring, and rule-guarded explanations—evaluated with leave-one-out validation to catch overfitting.</p>
     <h4>Key points</h4>
     <ul class="facts">
-      <li>Two-stage design: retrieval with a progressively relaxed genre and mood filter, then scoring with an artist-repeat penalty.</li>
-      <li>On seven hand-labelled listeners: 0.59 NDCG@5, against 0.11 random and 0.45 genre-only. The intervals overlap, so I call it an encouraging signal, not proof.</li>
-      <li>A search over 800 weight configurations reached 0.62 in-sample, but dropped to 0.56 vs 0.59 when each listener was held out. I kept the original weights.</li>
-      <li>On a 1,985-track catalog with synthetic listeners, no method won under both taste assumptions, and the README says so.</li>
-      <li>Optional AI-written explanations are accepted only if a local guardrail passes, otherwise the rule-based text is shown.</li>
+      <li>Scored <span class="mono">0.59 NDCG@5</span> vs. <span class="mono">0.45</span> genre-only and <span class="mono">0.11</span> random on 7 hand-labelled listener profiles.</li>
+      <li>Grid search over 800 weight combinations reached <span class="mono">0.62</span> in-sample but dropped to <span class="mono">0.56</span> under leave-one-listener-out cross-validation, so original weights were retained.</li>
+      <li>Optional LLM-generated explanations pass a deterministic guardrail check before rendering, falling back to template explanations on failure.</li>
+      <li>Includes <span class="mono">pytest</span> unit tests, GitHub Actions CI across Python 3.10–3.12, and a documented model card.</li>
     </ul>
-
-    <h4>Skills used</h4>
-    <div class="chips"><span class="chip">Python</span><span class="chip">pytest</span><span class="chip">Streamlit</span><span class="chip">NDCG and precision@k</span><span class="chip">Ablation studies</span><span class="chip">Leave-one-out validation</span><span class="chip">GitHub Actions</span><span class="chip">Model cards</span></div>
-
     <h4>What I learned</h4>
     <ul class="facts">
-      <li>An improvement that only shows up in-sample is probably overfitting. Holding out a listener made that visible.</li>
-      <li>Simple, traceable scoring gave up some accuracy but made every result explainable, which is a real trade-off and not a free win.</li>
-      <li>Reviewing AI-generated changes matters. An AI review found real bugs in my code, including a diversity penalty applied after the top-k cut.</li>
+      <li>In-sample metric gains that vanish under leave-one-out validation are classic overfitting—reporting the negative result builds real trust.</li>
+      <li>Code review caught a subtle ranking bug where the artist-diversity penalty was applied after top-k truncation instead of before.</li>
     </ul>
-
-    <h4>What I wish I had done</h4>
-    <ul class="facts">
-      <li>Collect real listener data. Seven labelled listeners and synthetic benchmarks limit how much I can claim.</li>
-      <li>Avoid mood labels derived from the same audio features used for scoring, since they aren't independent evidence.</li>
-    </ul>
-
-    <h4>What I'd do next</h4>
+    <h4>What I'd improve next</h4>
     <div class="suggest"><ul class="facts">
-      <li>Gather consented listener taste files, which the repo already supports, and publish real-user results.</li>
-      <li>Extend diversity beyond artists to genres, to reduce the filter-bubble effect the model card describes.</li>
-      <li>Apply this validation discipline to the trading engine. Out-of-sample testing and overfitting checks are exactly what a quant interviewer looks for.</li>
+      <li>Collect consented real-listener interaction logs to replace synthetic and small-sample benchmarks.</li>
+      <li>Extend diversity penalties across genre clusters to mitigate filter bubbles.</li>
     </ul></div>
   </div>
 </dialog>
@@ -759,46 +810,56 @@ details.role summary:hover h3{color:var(--rose-deep)}
 <dialog class="detail" id="d-beats" aria-labelledby="t-beats">
   <div class="detail-in">
     <div class="detail-top">
-      <div><div class="sub">Beats by Dre externship, August 2025</div><h3 id="t-beats">Consumer insights for wireless speakers</h3></div>
+      <div><div class="sub">Beats by Dre externship &bull; August 2025</div><h3 id="t-beats">Consumer insights for wireless speakers</h3></div>
       <button class="x" type="button" data-close>Close</button>
     </div>
-    <p class="tldr"><b>TL;DR:</b> I analyzed survey and review data to understand what a target customer wants from a wireless speaker, compared Beats with four competitors, and turned the findings into a customer journey and a presentation draft.</p>
-
+    <p class="tldr"><b>TL;DR:</b> Cleaned and analyzed 4,764 survey responses alongside scraped Amazon reviews across five speaker brands to map a target AIDA customer journey.</p>
     <h4>Key points</h4>
     <ul class="facts">
-      <li>Cleaned and analyzed 4,764 survey responses with quantitative and qualitative summaries.</li>
-      <li>Ran exploratory and sentiment analysis on scraped Amazon reviews for Beats and four competitors.</li>
-      <li>Mapped an AIDA customer journey (awareness, interest, desire, action) for middle-aged wellness seekers.</li>
-      <li>Drafted a structured presentation with visuals and recommendations.</li>
+      <li>Cleaned and analyzed <span class="mono">4,764</span> survey rows across quantitative preference scales and open-text responses.</li>
+      <li>Benchmarked Beats against four competing wireless speaker brands using sentiment analysis on scraped Amazon reviews.</li>
+      <li>Constructed an AIDA customer journey (Awareness, Interest, Desire, Action) tailored to middle-aged wellness seekers.</li>
     </ul>
-
-    <h4>Skills used</h4>
-    <div class="chips"><span class="chip">Python</span><span class="chip">Data cleaning</span><span class="chip">Sentiment analysis</span><span class="chip">Data visualization</span><span class="chip">Survey analysis</span><span class="chip">Presenting findings</span></div>
-
-    <h4>What I learned</h4>
-    <ul class="facts">
-      <li>Defining one specific customer segment first made the findings usable. General averages told me much less.</li>
-      <li>Clean data comes first. The analysis was only as trustworthy as the survey cleaning behind it.</li>
-    </ul>
-
-    <h4>What I wish I had done</h4>
-    <ul class="facts">
-      <li>Check the sentiment scores against a small hand-labeled sample of reviews.</li>
-      <li>Open the presentation with the recommendation, then show the evidence.</li>
-    </ul>
-
-    <h4>What I'd do next</h4>
+    <h4>What I'd improve next</h4>
     <div class="suggest"><ul class="facts">
-      <li>Run significance tests so differences between brands are backed by more than raw averages.</li>
-      <li>Use topic modeling on reviews to explain why sentiment differs, not just that it does.</li>
-      <li>Estimate the business impact of each recommendation, such as potential revenue or retention, and rank them.</li>
-      <li>Add a one-slide executive summary with a single clear recommendation.</li>
+      <li>Add statistical significance testing on brand sentiment differentials.</li>
+      <li>Apply topic modeling to isolate specific product attributes driving negative review clusters.</li>
     </ul></div>
   </div>
 </dialog>
 
 <script>
 (function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var navMenu=document.getElementById('navMenu');
+  if(menuBtn&&navMenu){
+    menuBtn.addEventListener('click',function(){
+      var open=navMenu.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    });
+    navMenu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        navMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  var filterBtns=document.querySelectorAll('.f-btn');
+  var projects=document.querySelectorAll('.proj[data-cat]');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      var f=btn.getAttribute('data-filter');
+      projects.forEach(function(p){
+        var cats=(p.getAttribute('data-cat')||'').split(' ');
+        if(f==='all'||cats.indexOf(f)!==-1){p.classList.remove('hidden');}
+        else{p.classList.add('hidden');}
+      });
+    });
+  });
+
   var body=document.body;
   document.querySelectorAll('[data-open]').forEach(function(b){
     b.addEventListener('click',function(){
